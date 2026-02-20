@@ -1,0 +1,37 @@
+# FastAPI
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.31
+pymysql==1.1.1
+alembic==1.13.2
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# Validation
+pydantic==2.8.2
+pydantic-settings==2.3.4
+email-validator==2.2.0
+
+# R2 Storage
+boto3==1.34.158
+
+# Utils
+python-dotenv==1.0.1
+aiofiles==24.1.0
+httpx==0.27.0
+
+# Email
+aiosmtplib==3.0.2
+
+# Redis (optional)
+redis==5.0.8
+
+# Dev
+pytest==8.3.2
+pytest-asyncio==0.23.7
